@@ -1,0 +1,8 @@
+WIDTH = 1000
+HEIGHT = 700
+
+BLACK = (0, 0, 0)
+GREEN = (0, 255, 0)
+DARK_GREEN = (0, 100, 0)
+
+FPS = 60
